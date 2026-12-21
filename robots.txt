@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://setaylabs.org/mileage-per-diem-deduction-calculator/sitemap.xml
